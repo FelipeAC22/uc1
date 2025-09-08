@@ -1,0 +1,29 @@
+Projeto: Biblioteca Online Responsáveis: Felipe C,Felipe S e João P.B. 
+
+1.Introdução
+Este documento apresenta os requisitos de usuário do sistema Biblioteca Online e está organizado da
+seguinte forma: a Seção 2 contém uma descrição do propósito do sistema; e a Seção 3
+apresenta as listas de requisitos de usuário levantados junto ao cliente.
+
+2. Descrição do Propósito do Sistema
+O aplicativo  Biblioteca Saber+ visa ser um aplicativo onde o leitor possa fazer cadastro online, consultar o acervo, ver se o livro está disponível e fazer a reserva. Do nosso lado, os bibliotecários precisam registrar empréstimos, devoluções, aplicar multas e ver o histórico do usuário.
+
+3. Requisitos de Usuário
+Tomando por base o contexto do sistema, foram identificados os seguintes requisitos de
+usuário:
+Requisitos e Regras de Negócio
+Identificador Descrição Prioridade
+
+RF1 Cadastro e Perfil do Usuário
+RF1 - 01 Permitir o cadastro de novos usuários com nome, idade, e-mail e senha.
+RF1 - 02 Permitir o download do app na Play Store e na Aple Store.
+RF1 - 03 Permitir ao usuário visualizar os livros que já leu e, editar seus dados de perfil. 
+
+RF2 Planejamento Financeiro
+RF2 - 01 Permitir o usuário colocar métodos de pagamento caso queira comprar livros/pagar multas. 
+RF2 - 02 Permitir ao usuário registrar despesas.
+RF2 - 03 Oferecer metas financeiras personalizáveis (ex: economizar para comprar/alugar um livro).
+RF2 - 04 Enviar lembretes baseados nos padrões de gastos do usuário.
+
+RF3 Notificações
+RF3 - 01 Enviar notificações personalizadas aos usuários com base em seus gostos, escritores favoritos, dividas e descontos.
