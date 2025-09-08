@@ -1,0 +1,95 @@
+Documento de Definição de Requisitos
+
+Projeto: Projeto Biblioteca Municipal Saber+
+Responsáveis: Felipe C, Felipe S. e João
+
+1. Introdução
+Este documento apresenta os requisitos de usuário do sistema da Biblioteca Municipal Saber+ e está organizado da
+seguinte forma: a Seção 2 contém uma descrição do propósito do sistema; e a Seção 3
+apresenta as listas de requisitos de usuário levantados junto ao cliente.
+
+2. Descrição do Propósito do Sistema
+O objetivo deste aplicativo da Biblioteca Municipal Saber+ é criar um sistema onde o usuário possa fazer cadastro online, consultar o acervo, ver se o livro está disponível e fazer a reserva. E aos bibliotecários possam registrar empréstimos, devoluções, aplicar multas e ver o histórico do usuário.
+
+
+Requisitos e Regras do sistema
+
+RF1 Cadastro e Perfil do Usuário
+RF1 - 01 Permitir o cadastro de novos usuários com nome, idade, e-mail e senha.
+RF1 - 02 Permitir a criação de cadastro através do sistema Play Store e Apple Store.
+RF1 - 03 Permitir ao usuário visualizar e editar seus dados de perfil.
+RF1 - 04 Permitir ao usuário menor de idade cadastrar dados de seu responsável.
+
+RF2 Permissões ao usuário
+RF2 - 01 Permite ao usuário cancelar o recebimento de notificações.
+RF2 - 02 Permite ao usuário consultar o acervo da biblioteca.
+RF2 - 03 Permite ao usuário fazer reserva em um livro que não esteja disponível no momento para aluguel.
+RF2 - 04 Permite ao usuário enviar mensagem a biblioteca em caso de dúvidas.
+RF2 - 05 Permite ao usuário fazer o aluguel do livro através do sistema.
+RF2 - 06 Permite ao usuário pagamento de atrasos de aluguel através do sistema	
+
+
+RF Permissões aos administradores bibliotecários
+RF - O1 Permitir ao administrador cadastrar e gerenciem informações dentro do sistema.
+RF - 02 Permitir ao administrador visualizar relatórios de uso do aplicativo e desempenho dos usuários.
+RF - 03 Permite ao administrador bloquear o aluguel de livro ao usuário que estiver com a entrega ou o pagamento da multa em atraso.
+RF - 04 Permite ao administrador enviar mensagens ao usuário para responder dúvidas e notificar sobre prazo de aluguel.
+RF - 05 Permite ao administrador registrar empréstimos, devoluções, aplicar multas e ver o histórico do usuário.
+
+RF Notificações
+RF - 01 Enviar notificações quando estiver se aproximando da data de término de aluguel do livro.
+RF - 02 Enviar notificações quando o livro no qual o usuário colocou lembrete estiver disponível.
+RF - 03 Enviar notificações quando chegar livros novos a biblioteca.
+RF - 04 
+
+RF Planejamento Financeiro
+RF - 01 Permitir ao usuário cadastro de cartões de créditos e débitos
+RF - 02 Permitir ao usuário pagamento do atraso de entrega do livro através do crédito, débito, pix e boleto.
+RF - 03 Permitir ao usuário adulterar as informações dos cartões cadastrado para pagamento.
+RF - 04 Permitir ao usuário visualizar o histórico de pagamento de atrasos na entrega dos livros.
+RF - 05 Permitir ao usuário receber notificações de pagamento da multa em atraso.
+
+
+RNF Usabilidade e Experiência do Usuário.
+
+RNF - 01 A interface do usuário deve ser intuitiva, moderna e visualmente clara.
+RNF - 02 O aplicativo deve ser fácil de navegar, com fluxos claros e mínimos cliques para realizar as
+principais ações.
+RNF - 03 A linguagem utilizada deve ser acessível a todos os usuários.
+
+RNF2 Desempenho
+RNF - 01 O tempo de carregamento de telas e funcionalidades não deve exceder 3 segundos em
+condições de rede normais. 
+RNF - 02 A resposta a interações do usuário deve ser praticamente instantânea. 
+RNF - 03 O aplicativo deve consumir uma quantidade razoável de bateria do dispositivo.
+
+
+RNF Segurança
+RNF - 01 Os dados do usuário e administrador devem ser criptografados e armazenados de forma segura.
+RNF - 02 Implementar autenticação robusta para acesso ao aplicativo como senhas fortes.
+RNF - 03 Proteger contra acessos não autorizados e vazamento de dados.
+RNF - 04 Assegurar a conformidade com as leis de proteção de dados.
+
+RNF Confiabilidade Alta
+RNF - 01 O aplicativo deve estar indisponível apenas em períodos de manutenção
+programada.
+RNF - 02 Em caso de falha, o sistema deve ser capaz de se recuperar e minimizar a perda
+de dados de maneira rápida.
+RNF - 03 Notificações de compra devem ser entregues de maneira instantânea.
+
+RNF Compatibilidade 
+RNF - 01 O aplicativo deve ser compatível com as versões mais recentes dos sistemas operacionais
+Android e iOS.
+RNF - 02 Deve funcionar bem em diferentes tamanhos de tela e resoluções de dispositivos móveis.
+
+RNF Manutenibilidade 
+RNF - 01 O código-fonte deve ser bem documentado, modular e fácil de entender para futuras
+modificações e melhorias.
+RNF - 02 O sistema deve ser projetado para permitir a fácil adição de novas empresas parceiras e
+categorias de gastos. 
+
+RNF Escalabilidade Alta
+RNF - 01 O sistema deve ser capaz de suportar um aumento significativo no número de usuários e
+empresas parceiras sem degradação do desempenho.
+RNF - 02 A arquitetura do banco de dados deve ser escalável para acomodar o crescimento dos dados
+de transações e usuários.
